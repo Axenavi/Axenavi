@@ -9,11 +9,11 @@
 <h2 align="center">My plugins</h2>
 
 <p align="center">
-<a href="https://hangar.papermc.io/Axenavi/VoidRescue"><img src="assets/VoidRescue.png" width="19%" alt="VoidRescue"></a>
-<a href="https://hangar.papermc.io/Axenavi/TrimmedMobs"><img src="assets/TrimmedMobs.png" width="19%" alt="TrimmedMobs"></a>
-<a href="https://hangar.papermc.io/Axenavi/EasyTakeoff"><img src="assets/EasyTakeoff.png" width="19%" alt="EasyTakeoff"></a>
-<a href="https://hangar.papermc.io/Axenavi/RainGrowth"><img src="assets/RainGrowth.png" width="19%" alt="RainGrowth"></a>
-<a href="https://hangar.papermc.io/Axenavi/TurtleEggHatcher"><img src="assets/TurtleEggHatcher.png" width="19%" alt="TurtleEggHatcher"></a>
+<a href="https://hangar.papermc.io/Axenavi/VoidRescue"><img src="assets/VoidRescue.png" width="18%" alt="VoidRescue"></a>
+<a href="https://hangar.papermc.io/Axenavi/TrimmedMobs"><img src="assets/TrimmedMobs.png" width="18%" alt="TrimmedMobs"></a>
+<a href="https://hangar.papermc.io/Axenavi/EasyTakeoff"><img src="assets/EasyTakeoff.png" width="18%" alt="EasyTakeoff"></a>
+<a href="https://hangar.papermc.io/Axenavi/RainGrowth"><img src="assets/RainGrowth.png" width="18%" alt="RainGrowth"></a>
+<a href="https://hangar.papermc.io/Axenavi/TurtleEggHatcher"><img src="assets/TurtleEggHatcher.png" width="18%" alt="TurtleEggHatcher"></a>
 </p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Axenavi/Axenavi/output/downloads.svg" width="100%" alt="Hangar downloads for each plugin, in the same order as above"></p>
