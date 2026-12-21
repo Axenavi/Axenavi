@@ -1,0 +1,19 @@
+name: Plugin idea
+description: Suggest a new Minecraft plugin
+title: "Plugin idea: "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should the plugin do?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Minecraft version
+      placeholder: "26.4.1"
+  - type: textarea
+    id: similar
+    attributes:
+      label: Do any existing plugins do something similar?
