@@ -8,15 +8,21 @@
 
 <h2 align="center">My plugins</h2>
 
-<table align="center"><tr>
-<td align="center" width="20%"><a href="https://hangar.papermc.io/Axenavi/VoidRescue"><img src="assets/VoidRescue.png" width="96" alt=""><br><b>VoidRescue</b></a><br><sub>Drops players back in from the sky when they fall into the void</sub></td>
-<td align="center" width="20%"><a href="https://hangar.papermc.io/Axenavi/TrimmedMobs"><img src="assets/TrimmedMobs.png" width="96" alt=""><br><b>TrimmedMobs</b></a><br><sub>Lets mobs spawn with armor trims</sub></td>
-<td align="center" width="20%"><a href="https://hangar.papermc.io/Axenavi/EasyTakeoff"><img src="assets/EasyTakeoff.png" width="96" alt=""><br><b>EasyTakeoff</b></a><br><sub>Elytra takeoff from the ground with a rocket</sub></td>
-<td align="center" width="20%"><a href="https://hangar.papermc.io/Axenavi/RainGrowth"><img src="assets/RainGrowth.png" width="96" alt=""><br><b>RainGrowth</b></a><br><sub>Crops grow faster in the rain</sub></td>
-<td align="center" width="20%"><a href="https://hangar.papermc.io/Axenavi/TurtleEggHatcher"><img src="assets/TurtleEggHatcher.png" width="96" alt=""><br><b>TurtleEggHatcher</b></a><br><sub>Hatches turtle eggs automatically</sub></td>
-</tr></table>
+<p align="center">
+<a href="https://hangar.papermc.io/Axenavi/VoidRescue"><img src="assets/VoidRescue.png" width="19%" alt="VoidRescue"></a>
+<a href="https://hangar.papermc.io/Axenavi/TrimmedMobs"><img src="assets/TrimmedMobs.png" width="19%" alt="TrimmedMobs"></a>
+<a href="https://hangar.papermc.io/Axenavi/EasyTakeoff"><img src="assets/EasyTakeoff.png" width="19%" alt="EasyTakeoff"></a>
+<a href="https://hangar.papermc.io/Axenavi/RainGrowth"><img src="assets/RainGrowth.png" width="19%" alt="RainGrowth"></a>
+<a href="https://hangar.papermc.io/Axenavi/TurtleEggHatcher"><img src="assets/TurtleEggHatcher.png" width="19%" alt="TurtleEggHatcher"></a>
+</p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Axenavi/Axenavi/output/downloads.svg" width="100%" alt="Hangar downloads for each plugin, in the same order as above"></p>
+
+- **[VoidRescue](https://hangar.papermc.io/Axenavi/VoidRescue)**: drops players back in from the sky when they fall into the void
+- **[TrimmedMobs](https://hangar.papermc.io/Axenavi/TrimmedMobs)**: lets mobs spawn with armor trims
+- **[EasyTakeoff](https://hangar.papermc.io/Axenavi/EasyTakeoff)**: lets players take off with an elytra from the ground using a rocket
+- **[RainGrowth](https://hangar.papermc.io/Axenavi/RainGrowth)**: makes crops grow faster in the rain
+- **[TurtleEggHatcher](https://hangar.papermc.io/Axenavi/TurtleEggHatcher)**: hatches turtle eggs automatically
 
 <table align="center"><tr>
 <td width="50%" valign="top"><h3>Currently working on</h3><ul><li>Making new plugins for Paper servers</li><li>Keeping my plugins working on the latest Minecraft version</li></ul></td>

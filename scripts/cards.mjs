@@ -122,7 +122,7 @@ if (weeks.length < 50) throw new Error(`Only found ${weeks.length} weeks of cont
 
 const own = repos.filter(repo => !repo.fork);
 const totals = {};
-for (const languages of await Promise.all(own.map(repo => json(repo.languages_url)))) {
+for (const languages of await Promise.all(own.filter(repo => repo.name !== USER).map(repo => json(repo.languages_url)))) {
   for (const [name, size] of Object.entries(languages)) totals[name] = (totals[name] ?? 0) + size;
 }
 
