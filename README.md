@@ -25,13 +25,13 @@
 - **[TurtleEggHatcher](https://hangar.papermc.io/Axenavi/TurtleEggHatcher)**: hatches turtle eggs automatically
 
 <table align="center"><tr>
-<td width="50%" valign="top"><h3>Currently working on</h3><ul><li>Making new plugins for Paper servers</li><li>Keeping my plugins working on the latest Minecraft version</li></ul></td>
+<td width="50%" valign="top"><h3>Currently working on</h3><ul><li>Making new plugins for Paper servers</li><li>Keeping my plugins working on the latest Minecraft version</li><li>Building a desktop app with Rust and React</li></ul></td>
 <td width="50%" valign="top"><h3>About me</h3><ul><li>I play Minecraft as well as making plugins for it</li><li>I'm learning more Java and the Paper API</li><li>I like pixel art and retro-style games</li><li>I'm always happy to hear plugin ideas</li></ul></td>
 </tr></table>
 
 <h2 align="center">Tech stack</h2>
 
-<p align="center"><img src="assets/tech.svg" width="100%" alt="Java, Paper API, Maven, PHP, PocketMine, JavaScript, HTML, CSS, Vercel, Git"></p>
+<p align="center"><img src="assets/tech.svg" width="100%" alt="Java, Paper API, Maven, PHP, PocketMine, JavaScript, HTML, CSS, Vercel, Git, Rust, TypeScript, React, Python, Docker"></p>
 
 <h2 align="center">Statistics</h2>
 
