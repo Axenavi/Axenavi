@@ -17,6 +17,15 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/Axenavi/Axenavi/output/downloads-1.svg" width="100%" alt="Hangar downloads for each plugin above, in the same order"></p>
 
+- **[ToolMuseum](https://hangar.papermc.io/Axenavi/ToolMuseum)**: gives every player a museum for their tools, with every block they have broken
+- **[PunchStore](https://hangar.papermc.io/Axenavi/PunchStore)**: puts what you are holding into a chest when you punch it
+- **[BedPicker](https://hangar.papermc.io/Axenavi/BedPicker)**: lets players choose which of their beds to wake up in after they die
+- **[VoidRescue](https://hangar.papermc.io/Axenavi/VoidRescue)**: drops players back in from the sky when they fall into the void
+
+<details>
+<summary><b>More plugins</b></summary>
+<br>
+
 <p align="center">
 <a href="https://hangar.papermc.io/Axenavi/TrimmedMobs"><img src="assets/TrimmedMobs.png" width="18%" alt="TrimmedMobs"></a>
 <a href="https://hangar.papermc.io/Axenavi/EasyTakeoff"><img src="assets/EasyTakeoff.png" width="18%" alt="EasyTakeoff"></a>
@@ -26,14 +35,14 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/Axenavi/Axenavi/output/downloads-2.svg" width="100%" alt="Hangar downloads for each plugin above, in the same order"></p>
 
-- **[ToolMuseum](https://hangar.papermc.io/Axenavi/ToolMuseum)**: gives every player a museum for their tools, with every block they have broken
-- **[PunchStore](https://hangar.papermc.io/Axenavi/PunchStore)**: puts what you are holding into a chest when you punch it
-- **[BedPicker](https://hangar.papermc.io/Axenavi/BedPicker)**: lets players choose which of their beds to wake up in after they die
-- **[VoidRescue](https://hangar.papermc.io/Axenavi/VoidRescue)**: drops players back in from the sky when they fall into the void
 - **[TrimmedMobs](https://hangar.papermc.io/Axenavi/TrimmedMobs)**: lets mobs spawn with armor trims
 - **[EasyTakeoff](https://hangar.papermc.io/Axenavi/EasyTakeoff)**: lets players take off with an elytra from the ground using a rocket
 - **[RainGrowth](https://hangar.papermc.io/Axenavi/RainGrowth)**: makes crops grow faster in the rain
 - **[TurtleEggHatcher](https://hangar.papermc.io/Axenavi/TurtleEggHatcher)**: hatches turtle eggs automatically
+
+</details>
+
+<br>
 
 <table align="center"><tr>
 <td width="50%" valign="top"><h3>Currently working on</h3><ul><li>Making new plugins for Paper servers</li><li>Keeping my plugins working on the latest Minecraft version</li><li>Building a desktop app with Rust and React</li></ul></td>
