@@ -4,7 +4,9 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 
 const USER = 'Axenavi';
-const PLUGINS = ['VoidRescue', 'TrimmedMobs', 'EasyTakeoff', 'RainGrowth', 'TurtleEggHatcher'];
+// In the same order as the icons in the README, which has PER_ROW of them in a row.
+const PLUGINS = ['ToolMuseum', 'PunchStore', 'BedPicker', 'VoidRescue', 'TrimmedMobs', 'EasyTakeoff', 'RainGrowth', 'TurtleEggHatcher'];
+const PER_ROW = 4;
 const COLORS = { PHP: '#8f8fd0', Java: '#ee7f35', HTML: '#d9483b', CSS: '#9a6ad0', JavaScript: '#f2c14e' };
 const LEVELS = ['#3a2f66', '#3f6b3a', '#5a8f3a', '#8cc152', '#c8ea8e'];
 const out = process.argv[2] ?? 'dist';
@@ -53,7 +55,7 @@ function numbersCard(rows) {
 
 function downloadsCard(downloads) {
   const body = downloads.map(([, count], i) => {
-    const x = 82 + 164 * i;
+    const x = 410 + 152 * (i - (downloads.length - 1) / 2);
     return `<path d="M${x - 26} 22h6v10h6l-9 10l-9-10h6z" fill="#8cc152"/><text x="${x - 6}" y="39" font-size="18" font-weight="bold" fill="#f3e9d2">${escape(count.toLocaleString('en-US'))}</text>`;
   }).join('');
   return card(820, 62, `Hangar downloads: ${downloads.map(([name, count]) => `${name} ${count}`).join(', ')}`, body);
@@ -136,7 +138,8 @@ await Promise.all([
     ['Hangar downloads', downloads.reduce((sum, [, count]) => sum + count, 0)],
     ['On GitHub since', user.created_at.slice(0, 4)],
   ])),
-  writeFile(`${out}/downloads.svg`, downloadsCard(downloads)),
+  ...Array.from({ length: Math.ceil(downloads.length / PER_ROW) }, (_, row) =>
+    writeFile(`${out}/downloads-${row + 1}.svg`, downloadsCard(downloads.slice(row * PER_ROW, (row + 1) * PER_ROW)))),
   writeFile(`${out}/snake.svg`, snakeCard(weeks)),
 ]);
-console.log(`Drew 4 cards from ${own.length} repositories and ${weeks.length} weeks`);
+console.log(`Drew the cards from ${own.length} repositories and ${weeks.length} weeks`);
