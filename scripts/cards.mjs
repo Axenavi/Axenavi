@@ -4,9 +4,9 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 
 const USER = 'Axenavi';
-// In the same order as the icons in the README, which has PER_ROW of them in a row.
-const PLUGINS = ['ToolMuseum', 'PunchStore', 'BedPicker', 'VoidRescue', 'TrimmedMobs', 'EasyTakeoff', 'RainGrowth', 'TurtleEggHatcher'];
-const PER_ROW = 4;
+// In the same order as the icons in the README, which has up to PER_ROW of them in a row.
+const PLUGINS = ['DupeSwitch', 'ToolMuseum', 'PunchStore', 'BedPicker', 'VoidRescue', 'TrimmedMobs', 'EasyTakeoff', 'RainGrowth', 'TurtleEggHatcher'];
+const PER_ROW = 5;
 const COLORS = { PHP: '#8f8fd0', Java: '#ee7f35', HTML: '#d9483b', CSS: '#9a6ad0', JavaScript: '#f2c14e' };
 const LEVELS = ['#3a2f66', '#3f6b3a', '#5a8f3a', '#8cc152', '#c8ea8e'];
 const out = process.argv[2] ?? 'dist';

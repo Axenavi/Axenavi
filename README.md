@@ -9,6 +9,7 @@
 <h2 align="center">My plugins</h2>
 
 <p align="center">
+<a href="https://hangar.papermc.io/Axenavi/DupeSwitch"><img src="assets/DupeSwitch.png" width="18%" alt="DupeSwitch"></a>
 <a href="https://hangar.papermc.io/Axenavi/ToolMuseum"><img src="assets/ToolMuseum.png" width="18%" alt="ToolMuseum"></a>
 <a href="https://hangar.papermc.io/Axenavi/PunchStore"><img src="assets/PunchStore.png" width="18%" alt="PunchStore"></a>
 <a href="https://hangar.papermc.io/Axenavi/BedPicker"><img src="assets/BedPicker.png" width="18%" alt="BedPicker"></a>
@@ -17,6 +18,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/Axenavi/Axenavi/output/downloads-1.svg" width="100%" alt="Hangar downloads for each plugin above, in the same order"></p>
 
+- **[DupeSwitch](https://hangar.papermc.io/Axenavi/DupeSwitch)**: switches TNT, carpet, rail, sand and string dupes and bedrock breaking on and off in a menu
 - **[ToolMuseum](https://hangar.papermc.io/Axenavi/ToolMuseum)**: gives every player a museum for their tools, with every block they have broken
 - **[PunchStore](https://hangar.papermc.io/Axenavi/PunchStore)**: puts what you are holding into a chest when you punch it
 - **[BedPicker](https://hangar.papermc.io/Axenavi/BedPicker)**: lets players choose which of their beds to wake up in after they die
